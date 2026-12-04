@@ -57,7 +57,15 @@ h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--mute
 .card ul.pts li{margin:4px 0}
 .shot{margin:16px 0 4px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
 .shot img{display:block;width:100%;height:auto}
-.caption{font-size:13px;color:var(--muted)}
+.shot img.tall{max-height:440px;object-fit:cover}
+.caption{font-size:13px;color:var(--muted);margin-top:6px}
+figure{margin:16px 0 0}
+a.shot,video.shot{display:block;margin:0;width:100%;height:auto;background:#000}
+.shot img{display:block;width:100%;height:auto}
+.shot img.tall{max-height:440px;object-fit:cover}
+.media-split{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;align-items:start}
+.media-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:640px){.media-split,.media-two{grid-template-columns:1fr}}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
 .stat{border:1px solid var(--line);border-radius:10px;padding:12px}
 .stat b{display:block;font-size:22px;color:var(--accent)}
@@ -117,8 +125,18 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
         <div class="stat"><b>85%</b><span>of held-out injection attacks caught, with zero false alarms (300 test cases)</span></div>
         <div class="stat"><b>245</b><span>test calls: 71% auto-approved, 16% held for a human, 12% blocked</span></div>
       </div>
-      <figure class="shot" style="margin-bottom:0"><img src="img/leash-dashboard-overview.jpg" alt="Leash dashboard showing a live feed of allowed and blocked agent actions" loading="lazy" width="1200" height="880"></figure>
-      <p class="caption">Leash dashboard: each agent action with its decision. Blocked calls show in red.</p>
+      <div class="media-split">
+        <figure>
+          <video class="shot" controls playsinline preload="none" poster="img/leash-demo-poster.jpg" width="720" height="900">
+            <source src="img/leash-demo.mp4" type="video/mp4">
+          </video>
+          <figcaption class="caption">Demo video (50 s): the same task run without Leash, then with it.</figcaption>
+        </figure>
+        <figure>
+          <a href="img/leash-dashboard-overview.jpg" target="_blank" rel="noopener" class="shot"><img src="img/leash-dashboard-overview.jpg" alt="Leash dashboard showing a live feed of allowed and blocked agent actions" loading="lazy" width="1200" height="880"></a>
+          <figcaption class="caption">Leash dashboard: each agent action with its decision. Blocked calls show in red.</figcaption>
+        </figure>
+      </div>
       <ul class="tags"><li>Python</li><li>Rust</li><li>Machine learning</li><li>FastAPI</li><li>NVIDIA Nemotron</li></ul>
     </article>
 
@@ -129,6 +147,20 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
         <li>Finalist in a maritime competition: designed, fabricated and programmed an Unmanned Surface Vehicle (USV) with a multidisciplinary team, competing against the university's top teams.</li>
         <li>Used Excel for engineering calculations, SolidWorks for 3D design, and QGroundControl for navigation, under strict time and budget limits.</li>
       </ul>
+      <figure>
+        <a href="img/usv-tank-test.jpg" target="_blank" rel="noopener" class="shot"><img class="tall" src="img/usv-tank-test.jpg" alt="The team's USV, a catamaran with an orange electronics tube on two purple hulls, floating in a test tank" loading="lazy" width="1400" height="1050"></a>
+        <figcaption class="caption">Our USV floating in a test tank.</figcaption>
+      </figure>
+      <div class="media-two">
+        <figure>
+          <a href="img/usv-solidworks.jpg" target="_blank" rel="noopener" class="shot"><img src="img/usv-solidworks.jpg" alt="SolidWorks assembly of the USV: twin hulls, electronics tube and thrusters" loading="lazy" width="560" height="400"></a>
+          <figcaption class="caption">SolidWorks assembly of the hulls, electronics tube and thrusters.</figcaption>
+        </figure>
+        <figure>
+          <a href="img/usv-calculations.jpg" target="_blank" rel="noopener" class="shot"><img src="img/usv-calculations.jpg" alt="Final calculations spreadsheet with buoyancy, weight and center of mass" loading="lazy" width="980" height="290"></a>
+          <figcaption class="caption">Final calculations: buoyant force of 128.6 N against a total weight of 82.0 N, plus center of mass.</figcaption>
+        </figure>
+      </div>
       <ul class="tags"><li>SolidWorks</li><li>QGroundControl</li><li>Excel</li><li>Maritime</li></ul>
     </article>
 
