@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicolas Pitre | Mechanical Engineering, Texas A&amp;M</title>
+<meta name="description" content="Nicolas Pitre, Mechanical Engineering student at Texas A&amp;M. Projects in subsea, maritime and software. Seeking Summer 2027 internships.">
+<meta property="og:title" content="Nicolas Pitre | Mechanical Engineering, Texas A&amp;M">
+<meta property="og:description" content="Subsea, maritime and software projects. Seeking Summer 2027 internships.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b3954'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' fill='white' text-anchor='middle'%3ENP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f8fa; --surface:#ffffff; --text:#14202b; --muted:#56656f; --line:#e1e6ea;
+  --accent:#0b5e7e; --accent-soft:#e3f0f5; --navy:#0b3954;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0d151c; --surface:#142029; --text:#e8eef2; --muted:#9aabb6; --line:#24343f;
+    --accent:#5cc2e6; --accent-soft:#16323f; --navy:#0b3954;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:16px}
+nav .brand{font-weight:700;text-decoration:none;color:var(--text)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:14px}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--accent)}
+@media (max-width:560px){nav ul li.hide-sm{display:none}}
+
+header.hero{padding:64px 0 40px}
+.hero-grid{display:flex;gap:28px;align-items:center}
+.avatar{flex:0 0 auto;width:112px;height:112px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:38px;font-weight:700;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:0 0 8px;letter-spacing:-.02em}
+.tagline{font-size:18px;color:var(--muted);margin:0 0 16px}
+.pill{display:inline-block;background:var(--accent-soft);color:var(--accent);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);color:var(--text);background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+@media (prefers-color-scheme: dark){.btn.primary{color:#062330}}
+@media (max-width:560px){.hero-grid{flex-direction:column;align-items:flex-start}.avatar{width:88px;height:88px;font-size:30px}}
+
+section{padding:36px 0;border-top:1px solid var(--line)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:0 0 20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:18px}
+.card h3{margin:0;font-size:20px;line-height:1.3}
+.meta{color:var(--muted);font-size:14px;margin:4px 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.tags li{font-size:12.5px;padding:3px 9px;border-radius:6px;background:var(--accent-soft);color:var(--accent);font-weight:500}
+.card ul.pts{margin:8px 0 0;padding-left:20px}
+.card ul.pts li{margin:4px 0}
+.shot{margin:16px 0 4px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.shot img{display:block;width:100%;height:auto}
+.caption{font-size:13px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.stat{border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:22px;color:var(--accent)}
+.stat span{font-size:13px;color:var(--muted)}
+@media (max-width:560px){.stats{grid-template-columns:1fr}}
+.placeholder{border:1px dashed #c98a00;background:#fff7e0;color:#7a5400;border-radius:6px;padding:2px 6px;font-size:14px}
+@media (prefers-color-scheme: dark){.placeholder{background:#2e2408;color:#f3c75a}}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.skills h4{margin:0 0 6px;font-size:15px}
+.skills p{margin:0;color:var(--muted);font-size:15px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Nicolas Pitre</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li class="hide-sm"><a href="#experience">Experience</a></li>
+      <li class="hide-sm"><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="top">
+<header class="hero">
+  <div class="wrap hero-grid">
+    <!-- To add a headshot: put photo at img/headshot.jpg and replace "NP" with <img src="img/headshot.jpg" alt="Nicolas Pitre"> -->
+    <div class="avatar" aria-hidden="true">NP</div>
+    <div>
+      <h1>Nicolas Pitre</h1>
+      <p class="tagline">Mechanical Engineering student at Texas A&amp;M University (Class of 2029, GPA 3.94). I work on subsea, maritime and software projects.</p>
+      <span class="pill">Seeking Summer 2027 internships: subsea/offshore, maritime, software/AI</span>
+      <div class="cta">
+        <a class="btn primary" href="mailto:nicopitre1@gmail.com">Email me</a>
+        <a class="btn" href="https://www.linkedin.com/in/nicolaspitre1" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- Resume (PDF) button goes here once the public PDF is ready -->
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+
+    <article class="card">
+      <div class="row"><h3>Leash: security gateway for clinical AI agents</h3></div>
+      <p class="meta">Tidal Byte 2026 hackathon · November 2026 · Team of 4, built in under 11 hours</p>
+      <p>A runtime gateway that checks every action a clinical AI agent takes, then allows it, blocks it, or holds it for a human to review. Entered in the main theme and NVIDIA's "Best Use of Nemotron" track. Built with Rowan Haber, Salvador Jimenez and Zarek Haleem. All patient data is synthetic.</p>
+      <!-- TODO add once Nico confirms: <p><strong>My part:</strong> <span class="placeholder">&lt;what you built, the tools you used, and its result&gt;</span></p> -->
+      <div class="stats">
+        <div class="stat"><b>3 of 3</b><span>attack calls blocked in the demo, with all 17 legitimate calls passing</span></div>
+        <div class="stat"><b>85%</b><span>of held-out injection attacks caught, with zero false alarms (300 test cases)</span></div>
+        <div class="stat"><b>245</b><span>test calls: 71% auto-approved, 16% held for a human, 12% blocked</span></div>
+      </div>
+      <figure class="shot" style="margin-bottom:0"><img src="img/leash-dashboard-overview.jpg" alt="Leash dashboard showing a live feed of allowed and blocked agent actions" loading="lazy" width="1200" height="880"></figure>
+      <p class="caption">Leash dashboard: each agent action with its decision. Blocked calls show in red.</p>
+      <ul class="tags"><li>Python</li><li>Rust</li><li>Machine learning</li><li>FastAPI</li><li>NVIDIA Nemotron</li></ul>
+    </article>
+
+    <article class="card">
+      <h3>ABS SMART Competition: unmanned surface vehicle</h3>
+      <p class="meta">Finalist · Fall 2025 to Spring 2026 · Multidisciplinary team</p>
+      <ul class="pts">
+        <li>Finalist in a maritime competition: designed, fabricated and programmed an Unmanned Surface Vehicle (USV) with a multidisciplinary team, competing against the university's top teams.</li>
+        <li>Used Excel for engineering calculations, SolidWorks for 3D design, and QGroundControl for navigation, under strict time and budget limits.</li>
+      </ul>
+      <ul class="tags"><li>SolidWorks</li><li>QGroundControl</li><li>Excel</li><li>Maritime</li></ul>
+    </article>
+
+    <article class="card">
+      <h3>Subsea Tieback Student Design Competition</h3>
+      <p class="meta">Student Competitor · New Orleans, LA · March 2026</p>
+      <ul class="pts">
+        <li>Worked with a team over two days on a simulated ultra-long subsea tieback (90 to 110 km) from a heavy-oil discovery with added geophysical challenges.</li>
+        <li>Applied engineering concepts to evaluate the problem, reviewed CAPEX/OPEX, and prepared subsea architecture models.</li>
+        <li>Presented a $1B+ solution to the judging panel, built on an FPSO system that was technically feasible and operable under cold-environment flow assurance constraints.</li>
+      </ul>
+      <ul class="tags"><li>Subsea architecture</li><li>Flow assurance</li><li>CAPEX/OPEX</li><li>FPSO</li></ul>
+    </article>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <h2>Experience &amp; activities</h2>
+    <article class="card">
+      <h3>Student Assistant to the Provost and Executive Vice President</h3>
+      <p class="meta">Office of the Provost, Texas A&amp;M · College Station, TX · September 2026 to present</p>
+      <ul class="pts">
+        <li>Provide administrative and operational support to the university's senior academic leadership, serving 70,000+ students.</li>
+        <li>Manage confidential correspondence, scheduling and records for senior leadership.</li>
+      </ul>
+    </article>
+    <article class="card">
+      <h3>SNAME/MTS</h3>
+      <p class="meta">Member · Texas A&amp;M University at Galveston · Fall 2025 to Spring 2026</p>
+      <ul class="pts">
+        <li>Represented the A&amp;M Galveston campus at the International WorkBoat Show 2025.</li>
+        <li>Learned from industry professionals through seminars across dredging, naval architecture and environmental engineering.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills &amp; education</h2>
+    <div class="skills">
+      <div class="card"><h4>Engineering &amp; CAD</h4><p>SolidWorks (CSWA certified), Autodesk Inventor, AutoCAD</p></div>
+      <div class="card"><h4>Software</h4><p>Python</p></div>
+      <div class="card"><h4>Languages</h4><p>English, conversational Spanish</p></div>
+      <div class="card"><h4>Education</h4><p>B.S. Mechanical Engineering, Texas A&amp;M University, August 2025 to May 2029. GPA 3.94.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>I'm looking for Summer 2027 internships in subsea/offshore, maritime, or software/AI. US citizen, based in Katy, TX.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:nicopitre1@gmail.com">nicopitre1@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/nicolaspitre1" target="_blank" rel="noopener">LinkedIn</a>
+      <!-- Resume (PDF) button goes here once the public PDF is ready -->
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Nicolas Pitre</div></footer>
+</body>
+</html>
